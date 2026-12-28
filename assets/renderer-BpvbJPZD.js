@@ -1,4 +1,4 @@
-import{n as e}from"./three.module-1vhNMW3l.js";import{An as t,Bn as n,Bt as r,Nr as i,Nt as a,Wr as o,bi as s,di as c,kn as l,mn as u,oi as d,on as f,qr as p,wi as m,xi as h,zt as g}from"./terrain-WThPGwYS.js";var _={name:`CopyShader`,uniforms:{tDiffuse:{value:null},opacity:{value:1}},vertexShader:`
+import{n as e}from"./three.module-BCt_VMW0.js";import{An as t,Bn as n,Bt as r,Nr as i,Nt as a,Wr as o,bi as s,di as c,kn as l,mn as u,oi as d,on as f,qr as p,wi as m,xi as h,zt as g}from"./terrain-CMmE0SpG.js";var _={name:`CopyShader`,uniforms:{tDiffuse:{value:null},opacity:{value:1}},vertexShader:`
 
 		varying vec2 vUv;
 
