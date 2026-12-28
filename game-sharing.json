@@ -1,5 +1,6 @@
 {
   "schemaVersion": 2,
+  "publicationOrigin": "https://cavewild-blvbprbn.manus.game",
   "title": "رجل الكهف ضد البرية",
   "description": "اصطد وحوشًا أصلية عبر جزيرة بركانية خضراء، تفادَ هجماتها المُعلنة، قطّع الغنائم، اصنع معدات أفضل، ابنِ معسكرك على ثلاث مراحل، وأعد إشعال برج الإشارة. مصممة أولًا للهواتف باللمس وبالعربية.",
   "defaultCaptions": {
@@ -9,7 +10,23 @@
     "discord": "رجل الكهف ضد البرية: صيد ثلاثي الأبعاد بالعربية على الهاتف. تفادَ، عاقب، قطّع، اصنع، وأضئ برج الإشارة."
   },
   "assets": {
-    "og": "assets/share/og.png",
-    "favicon": "assets/share/favicon.png"
+    "og": {
+      "digest": "sha256:a9099c4a6cea624b46d836a25c47f176cddceb5fc41467829175c903cdc77054",
+      "path": "share/a9099c4a6cea624b46d836a25c47f176cddceb5fc41467829175c903cdc77054.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630,
+      "sizeBytes": 1647048,
+      "sourcePath": "assets/share/og.png"
+    },
+    "favicon": {
+      "digest": "sha256:6f1c058537e54636685eb6be8b8e45282e757cacb6592365e8b923ab8e84e707",
+      "path": "share/6f1c058537e54636685eb6be8b8e45282e757cacb6592365e8b923ab8e84e707.png",
+      "mime": "image/png",
+      "width": 64,
+      "height": 64,
+      "sizeBytes": 9057,
+      "sourcePath": "assets/share/favicon.png"
+    }
   }
 }

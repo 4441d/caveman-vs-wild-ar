@@ -1,8 +1,0 @@
-node_modules/
-dist/
-shots/
-scratch/
-assets.lock.json
-
-.manus-webdev/
-.manus-starter-init.json
