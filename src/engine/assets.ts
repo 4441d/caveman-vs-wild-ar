@@ -15,12 +15,12 @@ import MANIFEST_JSON from './manifest.json'
  */
 export type Stage = 'boot' | 'coast' | 'highlands' | 'caldera'
 
-const M = (n: string) => `/models/${n}.glb`
-const S = (n: string) => `/audio/sfx/${n}.mp3`
-const L = (n: string) => `/audio/layers/${n}.mp3`
-const A = (n: string) => `/audio/amb/${n}.mp3`
-const MU = (n: string) => `/audio/music/${n}.mp3`
-const T = (n: string) => `/vfx/${n}.webp`
+const M = (n: string) => `./models/${n}.glb`
+const S = (n: string) => `./audio/sfx/${n}.mp3`
+const L = (n: string) => `./audio/layers/${n}.mp3`
+const A = (n: string) => `./audio/amb/${n}.mp3`
+const MU = (n: string) => `./audio/music/${n}.mp3`
+const T = (n: string) => `./vfx/${n}.webp`
 
 export const MANIFEST: Record<Stage, string[]> = MANIFEST_JSON
 
@@ -77,7 +77,7 @@ export class Assets {
     try {
       if (url.endsWith('.glb')) e.value = await this.gltfLoader.loadAsync(url)
       else if (url.endsWith('.webp') || url.endsWith('.png') || url.endsWith('.jpg')) {
-        if (url.startsWith('/vfx/')) {
+        if (url.startsWith('./vfx/')) {
           const t = await this.texLoader.loadAsync(url)
           t.colorSpace = THREE.SRGBColorSpace
           e.value = t

@@ -1,8 +1,12 @@
 node_modules/
 dist/
 shots/
+/.manus-webdev/preview-identity.json
 scratch/
-assets.lock.json
-
-.manus-webdev/
-.manus-starter-init.json
+art/models/raw/
+art/tripo/
+art/
+assets/megakit/
+# Assets restored from assets.lock.json
+/assets/share/favicon.png
+/assets/share/og.png

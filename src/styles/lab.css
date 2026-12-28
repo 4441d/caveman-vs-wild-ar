@@ -1,4 +1,4 @@
-@font-face { font-family: 'Cairo'; src: url('/fonts/Cairo-400-arabic.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Cairo'; src: url('./fonts/Cairo-400-arabic.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; background: #17110b; color: #fff4e0; font: 14px/1.4 'Cairo', system-ui, sans-serif; }
 #lab { display: grid; grid-template-columns: 250px 1fr 380px; height: 100vh; }
